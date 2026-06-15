@@ -1,0 +1,27 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.bak
+*.tmp
+
+# MATLAB generated folders/files
+slprj/
+codegen/
+*.slxc
+*.mex*
+
+# Generated project cache/output files
+extracted_dataset.mat
+A2_peaks_indices.mat
+
+# Local result folders
+figures/
+outputs/
+results/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
